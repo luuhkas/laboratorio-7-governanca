@@ -3,7 +3,7 @@
 Tópicos em Ciência de Dados, UTFPR Santa Helena.
 Lucas Silva Maués, RA 2476878.
 
-App publicado: (colar o link do Streamlit Cloud aqui)
+App publicado: https://laboratorio-7-governanca.streamlit.app/
 
 ## O que é
 
